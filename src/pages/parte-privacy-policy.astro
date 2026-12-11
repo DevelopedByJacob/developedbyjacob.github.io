@@ -48,6 +48,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             <li>Manual arrows, circles and text annotations.</li>
             <li>Local PDF files, recoverable trash and temporary files needed to complete operations.</li>
             <li>Preferences, the report eligible for free PDF exports and purchase information used to verify Pro access.</li>
+            <li>Whether developer-provided tester access is enabled. Access codes are checked locally and are not retained as plaintext by the Application.</li>
           </ul>
           <p class="mt-3">Report content is not uploaded to a server operated by the developer. The developer cannot remotely view or retrieve the reports or photos stored in the Application. Photos and text can contain personal or confidential information: only add information you are authorised to use.</p>
         </section>
@@ -72,6 +73,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <p class="mt-3">The Application receives and stores purchase information needed to verify, acknowledge and restore access, such as the product identifier, purchase token, signed receipt, signature and purchase state. This verification record is stored separately from reports. The Application does not request or receive your payment card number or Google password, and the developer does not operate a purchase-verification server.</p>
           <p class="mt-3">Google processes purchases, account and transaction information under its own policies. Google Play and its supporting services may also process technical and diagnostic information to operate their services, maintain security and prevent fraud. This processing is distinct from your locally stored report content; the Application does not send report photos, client details or notes to Google Play Billing.</p>
           <p class="mt-3">For Google's practices, see the <a href="https://policies.google.com/privacy" class="text-accent-700 dark:text-accent-400 hover:underline">Google Privacy Policy</a> and <a href="https://play.google.com/about/play-terms/" class="text-accent-700 dark:text-accent-400 hover:underline">Google Play Terms of Service</a>. Google controls retention of the information it processes for payments and its services.</p>
+          <p class="mt-3">Authorised testers may be given a separate access code to review Pro features without making a purchase. The code is verified locally against a salted password hash. The resulting access record is encrypted and authenticated using a key held in Android Keystore on that installation. This access does not create a Google Play purchase or change existing purchase records.</p>
         </section>
 
         <section>
@@ -99,7 +101,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
         <section>
           <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">10. Security and your controls</h2>
-          <p>Private Application files are protected by Android's application sandbox. They are not encrypted by a separate password or encryption layer provided by the Application. No electronic system can guarantee absolute security. Protect your device and store exported files securely.</p>
+          <p>Private Application files are protected by Android's application sandbox. Report content and exported files do not have a separate password or encryption layer provided by the Application. The tester-access record is encrypted as described above; this does not encrypt report photos, notes or backups. No electronic system can guarantee absolute security. Protect your device and store exported files securely.</p>
           <p class="mt-3">You can view, edit, export or delete your local reports and manage external copies yourself. Contact the developer for privacy questions or requests concerning support communications or other information the developer actually holds. Depending on applicable law, you may have rights to access, correct, delete or obtain your information and to complain to a data protection authority. Requests concerning Google's information should also be directed through Google's privacy controls.</p>
         </section>
 
